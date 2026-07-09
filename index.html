@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Memory Archive</title>
+
+    <!-- p5.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="color-title">
+            <span class="t1">My</span>
+            <span class="t2">Audio</span>
+            <span class="t3">Memory</span>
+            <span class="t4">Archive</span>
+        </h1>
+
+        <div class="control-panel">
+            <p style="font-size: 20px; margin-bottom:20px;">
+                The sound can bring back different scenes for me.  
+                Click on different my cat emojis to recall different scenes.
+            </p>
+
+            <!-- emotion button-->
+            <div class="emotion-buttons">
+
+                <div class="emotion-item">
+                    <button id="happy" class="img-btn">
+                        <img src="happy.jpg" alt="happy">
+                    </button>
+                    <p class="emotion-label">Happy</p>
+                </div>
+
+                <div class="emotion-item">
+                    <button id="sad" class="img-btn">
+                        <img src="sad.jpg" alt="sad">
+                    </button>
+                    <p class="emotion-label">Sad</p>
+                </div>
+
+                <div class="emotion-item">
+                    <button id="angry" class="img-btn">
+                        <img src="angry.jpg" alt="angry">
+                    </button>
+                    <p class="emotion-label">Angry</p>
+                </div>
+
+                <div class="emotion-item">
+                    <button id="anxious" class="img-btn">
+                        <img src="anxious.jpg" alt="anxious">
+                    </button>
+                    <p class="emotion-label">Anxious</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- p5 canvas -->
+        <div id="p5-canvas"></div>
+    </div>
+
+    <!-- m4a -->
+    <audio id="audioHappy1" src="happy.m4a"></audio>
+    <audio id="audioHappy2" src="happy2.m4a"></audio>
+
+    <audio id="audioSad" src="sad.m4a"></audio>
+    <audio id="audioAngry" src="Angry.m4a"></audio>
+    <audio id="audioAnxious" src="Anxious.m4a"></audio>
+
+    <!-- 555.js -->
+    <script src="555.js"></script>
+
+    <!-- emotion explain-->
+    <div class="emotion-description" id="emotionDescription">
+        <p class="placeholder">Click an emotion to see the memory.</p>
+    
+        <p data-emotion="happy"><strong>Happy:</strong> When I went out for dinner with my friends./Cat purring</p>
+        <p data-emotion="sad"><strong>Sadness:</strong> I cried when I encountered difficulties with my homework.</p>
+        <p data-emotion="angry"><strong>Angrey:</strong> The noise from upstairs.</p>
+        <p data-emotion="anxious"><strong>Anxiety:</strong> When I'm in class.</p>
+    </div>
+    
+</body>
+</html>

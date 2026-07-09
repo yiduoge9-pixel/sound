@@ -1,0 +1,250 @@
+body {
+    font-family: 'Arial', 'Microsoft YaHei', sans-serif;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 2.2em;
+}
+
+.subtitle {
+    color: #7f8c8d;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.data-notice {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 15px 0;
+    font-size: 0.9em;
+    color: #856404;
+}
+
+.control-panel {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+#happy { 
+    background: linear-gradient(135deg, #FFEB3B, #FFC107);
+    color: #333;
+}
+#sad { 
+    background: linear-gradient(135deg, #2196F3, #1976D2);
+    color: white;
+}
+#angry { 
+    background: linear-gradient(135deg, #F44336, #D32F2F);
+    color: white;
+}
+#anxious { 
+    background: linear-gradient(135deg, #9C27B0, #7B1FA2);
+    color: white;
+}
+
+.stats-panel {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0;
+    padding: 15px;
+    background: #e8f4fd;
+    border-radius: 10px;
+    font-size: 0.9em;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-value {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #2980b9;
+}
+
+.algorithm-output {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    font-family: 'Courier New', monospace;
+    text-align: left;
+}
+
+.optimization-log {
+    max-height: 100px;
+    overflow-y: auto;
+    font-size: 0.85em;
+}
+
+.log-entry {
+    margin: 5px 0;
+    padding: 3px 0;
+    border-bottom: 1px solid #34495e;
+}
+
+.timestamp {
+    color: #7f8c8d;
+    font-size: 0.8em;
+}
+
+#p5-canvas {
+    border: 2px solid #bdc3c7;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+.emotion-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.img-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.img-btn img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+}
+
+.img-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.img-btn:active {
+    transform: scale(0.98);
+}
+.emotion-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.emotion-label {
+    margin-top: 14px;
+    font-size: 14px;              /* 更细腻 */
+    font-weight: 400;             /* 不要粗体 */
+    letter-spacing: 2.5px;        /* 展览感的关键 */
+    color: #666;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    text-transform: none;         /* 保留首字母大写 */
+}
+
+.color-title {
+    font-size: 3em;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.color-title span {
+    margin: 0 6px;
+}
+
+.color-title .t1 { color: #FFD54F; } /* happy */
+.color-title .t2 { color: #42A5F5; } /* sad */
+.color-title .t3 { color: #EF5350; } /* angry */
+.color-title .t4 { color: #AB47BC; } /* anxious */
+/* ===== 情绪背景色 ===== */
+
+
+body.happy-bg {
+    background: linear-gradient(135deg, #FFF8E1 0%, #FFE082 100%);
+}
+body.sad-bg {
+    background: linear-gradient(135deg, #E3F2FD 0%, #90CAF9 100%);
+}
+body.angry-bg {
+    background: linear-gradient(135deg, #FDECEA 0%, #EF9A9A 100%);
+}
+body.anxious-bg {
+    background: linear-gradient(135deg, #F3E5F5 0%, #CE93D8 100%);
+}
+/* 情绪文字说明区 */
+.emotion-description {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.emotion-description p {
+    margin: 10px 0;
+}
+
+.emotion-description strong {
+    display: inline-block;
+    width: 90px;          /* 对齐情绪词 */
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+/* 情绪说明：只显示当前情绪 */
+.emotion-description p {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.emotion-description p.active {
+    display: block;
+    opacity: 1;
+}
+
+.emotion-description .placeholder {
+    display: block;
+    opacity: 0.6;
+    font-style: italic;
+}
